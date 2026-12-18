@@ -1,0 +1,4 @@
+# SmartCanteen Database Requirements
+
+bcrypt>=4.0.0
+pytest>=8.0.0

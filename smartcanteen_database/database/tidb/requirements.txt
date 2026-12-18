@@ -1,0 +1,7 @@
+# SmartCanteen TiDB Cloud Database Requirements
+bcrypt>=4.0.0
+certifi>=2024.0.0
+cryptography>=42.0.0
+pymysql>=1.1.0
+pytest>=8.0.0
+python-dotenv>=1.0.0

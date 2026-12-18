@@ -1,0 +1,26 @@
+# Python / Test caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# SQLite generated databases, WAL runtime files & backups
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+database/smartcanteen.db
+database/backup/
+database/backups/
+
+# Scratch / OS artifacts
+.DS_Store
+Thumbs.db
+tmp/
